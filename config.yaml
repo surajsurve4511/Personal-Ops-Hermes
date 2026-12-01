@@ -1,0 +1,51 @@
+# Distribution defaults. Hermes preserves a user's tuned config on normal updates.
+# The bootstrap script also applies the safety/platform settings explicitly.
+
+approvals:
+  mode: smart
+
+display:
+  busy_input_mode: queue
+
+session_reset:
+  mode: none
+
+memory:
+  memory_enabled: true
+  user_profile_enabled: true
+  write_approval: true
+
+skills:
+  write_approval: true
+
+cron:
+  mirror_delivery: true
+
+kanban:
+  auto_decompose: true
+  auto_decompose_per_tick: 3
+  failure_limit: 2
+
+# This is intentionally not a kitchen-sink tool configuration. The bootstrap
+# script enables the needed platform toolsets if they exist in your Hermes build.
+platform_toolsets:
+  telegram:
+    - web
+    - browser
+    - kanban
+    - memory
+    - file
+    - terminal
+    - todo
+    - delegation
+    - cronjob
+  cli:
+    - web
+    - browser
+    - kanban
+    - memory
+    - file
+    - terminal
+    - todo
+    - delegation
+    - cronjob

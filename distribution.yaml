@@ -1,0 +1,39 @@
+name: personal-ops
+version: 0.1.0
+description: "Personal AI Operations System for sales, career, projects, scheduling, CRM and GATE-first time protection."
+hermes_requires: ">=0.12.0"
+author: "Suraj Personal Ops"
+license: "Private / personal use"
+
+env_requires:
+  - name: TELEGRAM_BOT_TOKEN
+    description: "Telegram bot token for the personal operations control plane"
+    required: true
+  - name: GATE_APP_BASE_URL
+    description: "Base URL of your existing GATE preparation application"
+    required: false
+    default: ""
+  - name: GATE_APP_TOKEN
+    description: "Optional API token for the GATE preparation application"
+    required: false
+    default: ""
+  - name: GATE_TODAY_ENDPOINT
+    description: "Optional relative/absolute endpoint returning today's protected study schedule"
+    required: false
+    default: "/api/gate/today"
+  - name: GATE_PROGRESS_ENDPOINT
+    description: "Optional relative/absolute endpoint returning GATE progress"
+    required: false
+    default: "/api/gate/progress"
+
+# Keep local/user-owned setup and runtime state outside distribution updates.
+distribution_owned:
+  - SOUL.md
+  - config.yaml
+  - skills/
+  - cron/
+  - distribution.yaml
+  - workspace/templates/
+  - scripts/
+  - README.md
+  - .gitignore

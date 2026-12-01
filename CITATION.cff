@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use Personal-Ops-Hermes in your research, agent workflows, or software, please cite it using the metadata below."
+title: "Personal-Ops-Hermes: Approval-Gated Autonomous Personal Operations & CRM Agent Distribution"
+version: 0.1.0
+date-released: 2026-12-01
+authors:
+  - family-names: "Surve"
+    given-names: "Suraj Prakash"
+    alias: "surajsurve4511"
+repository-code: "https://github.com/surajsurve4511/Personal-Ops-Hermes"
+url: "https://github.com/surajsurve4511/Personal-Ops-Hermes"
+license: "AGPL-3.0-or-later"
+keywords:
+  - ai-agents
+  - personal-ops
+  - hermes-agent
+  - approval-governance
+  - human-in-the-loop
+  - telegram-bot
+  - crm-automation
+  - sales-ops
